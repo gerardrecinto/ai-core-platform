@@ -2,7 +2,7 @@
 
 One governed way for engineers to use AI assistants. A gateway checks who is asking, what data class they may use, scans the prompt, enforces rate and budget limits, routes to an allowed model with fallback, and audits every call. Approved tools are served over MCP and can queue jobs on-prem as the requesting engineer.
 
-A lab: stdlib Python, mock model providers, synthetic identities. No real Entra, Bedrock, vLLM, VMware or LSF. Docs and live simulator: https://gerardrecinto.github.io/ai-core-platform/
+Stdlib Python, mock model providers, synthetic identities. No real Entra, Bedrock, vLLM, VMware or LSF. Docs and live simulator: https://gerardrecinto.github.io/ai-core-platform/
 
 ## Run
 
